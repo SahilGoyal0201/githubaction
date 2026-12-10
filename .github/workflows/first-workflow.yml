@@ -8,5 +8,5 @@ jobs:
         run: echo "hello this is the first flow"
       - name: bye github action
         run: echo "bye github"
-      - name: fail job intentionally
-        run: exit 1
+      #- name: fail job intentionally
+      #  run: exit 1
