@@ -1,6 +1,6 @@
 name: validate jobs
 on: 
-  worklow_run:
+  workflow_run:
     workflows: [First Workflow]
     types:
       - completed
