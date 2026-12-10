@@ -1,5 +1,9 @@
 name: validate jobs
-on: push
+on: 
+  worklow_run:
+    workflows: [First Workflow]
+    types:
+      - completed
 jobs:
   validate-html:
     runs-on: ubuntu-latest
